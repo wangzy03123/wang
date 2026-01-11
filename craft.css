@@ -1,0 +1,78 @@
+#history_box {
+    width: 100%;
+    background: url(../images/bg9.jpg);
+    background-size: 100% auto;
+}
+
+.main_txt {
+    width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.main_txt p {
+    text-indent: 2rem;
+    color: #666666;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 10px;
+}
+
+.main_txt img {
+    width: 100%;
+}
+
+#introduce_list {
+    width: 1080px;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+
+#introduce_list li {
+    padding-bottom: 60px;
+}
+
+#introduce_list li img {
+    width: 240px;
+}
+
+#introduce_list li:nth-child(2n-1) img {
+    float: left;
+}
+
+#introduce_list li:nth-child(2n) img {
+    float: right;
+}
+
+.introduce_list_txt {
+    width: 780px;
+    display: inline-block;
+    float: right;
+    margin-left: 50px;
+}
+
+.introduce_list_txt h2 {
+    color: #333;
+    margin: 10px 0px;
+}
+
+.introduce_list_txt h2 span {
+    font-size: 16px;
+}
+
+.introduce_list_txt p {
+    color: #333;
+    margin: 10px 0px;
+    color: #666666;
+    font-size: 14px;
+    line-height: 30px;
+}
+
+.clear {
+    clear: both;
+}
+
+#introduce_list li:nth-child(2n) .introduce_list_txt {
+    float: left !important;
+    margin-left: 0px;
+}

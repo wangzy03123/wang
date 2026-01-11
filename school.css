@@ -1,0 +1,33 @@
+#history_box {
+    width: 100%;
+    background: url(../images/bg9.jpg);
+    background-size: 100% auto;
+}
+
+.main_txt {
+    width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.main_txt p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 10px;
+}
+
+.main_txt img {
+    width: 200px;
+    margin-right: 20px;
+    float: left;
+}
+
+.main_txt h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.clear {
+    clear: both;
+}
